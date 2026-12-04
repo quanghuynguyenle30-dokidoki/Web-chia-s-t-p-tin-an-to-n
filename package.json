@@ -1,0 +1,8 @@
+{
+  "name": "e2ee-safe-file-share",
+  "version": "1.0.0",
+  "description": "Website chia sẻ tập tin an toàn với mã hóa đầu cuối AES-GCM",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
